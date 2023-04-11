@@ -21,7 +21,7 @@ align-items: center;">
           color: white;
         }
 </style>
-<div display="inline-block" class="container" width="170" height="200" >
+<div display="inline-block" class="container" width="160" height="200" >
 <img width="150" height="150" alt="Screenshot 2023-04-11 at 3 55 14 PM" src="https://user-images.githubusercontent.com/12707741/231273587-d1408c34-1891-419d-90d8-9cfeeb278577.jpg">
 <div>Jonah Kornberg</div></div>
 <div display="inline-block" width="160" height="200">
