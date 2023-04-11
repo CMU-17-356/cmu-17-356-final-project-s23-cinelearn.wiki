@@ -12,7 +12,7 @@ Our language learning startup offers a unique and effective way to learn multipl
 
 <div style="display: flex;
 align-items: center;">
-<div width="160" height="200" display="inline-block">
+<div width="160" height="200" display="flex">
 <img width="150" height="150" alt="Screenshot 2023-04-11 at 3 55 14 PM" src="https://user-images.githubusercontent.com/12707741/231273587-d1408c34-1891-419d-90d8-9cfeeb278577.jpg">
 <div>Jonah Kornberg</div></div>
 <div width="160" height="200"display="inline-block">
