@@ -1,7 +1,7 @@
 # CineLearn
 
 <p align="center">
-![Cinelearn_logo_narrow](https://user-images.githubusercontent.com/22205351/231286470-6c202723-dc1f-4028-ab22-36a2a7b66f9c.png)
+<img src="https://user-images.githubusercontent.com/22205351/231286470-6c202723-dc1f-4028-ab22-36a2a7b66f9c.png" />
 </p>
 
 ## The Pitch 
