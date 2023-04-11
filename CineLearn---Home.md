@@ -9,10 +9,19 @@
 Our language learning startup offers a unique and effective way to learn multiple languages through overlayed subtitles on popular TV shows and movies, making language acquisition both fun and immersive. Say goodbye to tedious language exercises and hello to learning a new language while binge-watching your favorite shows!
 
 # The Team
-
+ 
 <div style="display: flex;
 align-items: center;">
-<div display="inline-block" class="test" width="170" height="200" >
+<style>
+        .container {
+          display: flex;
+          width: 100%;
+          height: 300px;
+          background-color: black;
+          color: white;
+        }
+</style>
+<div display="inline-block" class="container" width="170" height="200" >
 <img width="150" height="150" alt="Screenshot 2023-04-11 at 3 55 14 PM" src="https://user-images.githubusercontent.com/12707741/231273587-d1408c34-1891-419d-90d8-9cfeeb278577.jpg">
 <div>Jonah Kornberg</div></div>
 <div display="inline-block" width="160" height="200">
