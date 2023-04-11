@@ -12,18 +12,18 @@ Our language learning startup offers a unique and effective way to learn multipl
 
 <div style="display: flex;
 align-items: center;">
-<div width="160" height="200" display='inline-block'>
+<div width="160" height="200" display="inline-block">
 <img width="150" height="150" alt="Screenshot 2023-04-11 at 3 55 14 PM" src="https://user-images.githubusercontent.com/12707741/231273587-d1408c34-1891-419d-90d8-9cfeeb278577.jpg">
 <div>Jonah Kornberg</div></div>
-<div width="160" height="200"display='inline-block'>
+<div width="160" height="200"display="inline-block">
 <img width="150" height="150" alt="Screenshot 2023-04-11 at 3 55 15 PM" src="https://user-images.githubusercontent.com/12707741/231273668-ebaa05bc-1cd6-43f2-a785-842db88e5074.jpeg">
 <div>Zachary Nowak</div>
 </div>
-<div width="160" height="200" display='inline-block'>
+<div width="160" height="200" display="inline-block">
 <img width="150" height="150" alt="Screenshot 2023-04-11 at 3 55 16 PM" src="https://user-images.githubusercontent.com/12707741/231273709-059612ad-89b7-4ea5-b2b0-5e48d97696d8.jpeg">
 <div>Karthik Natarajan</div>
 </div>
-<div width="160" height="200" display='inline-block'>
+<div width="160" height="200" display="inline-block">
 <img width="150" height="150" alt="Screenshot 2023-04-11 at 3 55 17 PM" src="https://user-images.githubusercontent.com/12707741/231273756-557640e0-d7b4-4c54-8d0d-61c84eee1e9f.jpeg">
 <div>Chaofan Chen</div>
 </div>
